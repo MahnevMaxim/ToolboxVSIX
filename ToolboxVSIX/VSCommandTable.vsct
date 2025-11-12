@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommandTable xmlns="http://schemas.microsoft.com/VisualStudio/2005-10-18/CommandTable" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <Extern href="stdidcmd.h"/>
+  <Extern href="vsshlids.h"/>
+
+  <Commands package="guidToolboxVSIXPackage">
+    
+    <Groups>
+      <Group guid="guidToolboxVSIXPackageCmdSet" id="WorkflowToolsGroup" priority="0x0600">
+        <Parent guid="guidSHLMainMenu" id="IDM_VS_MENU_VIEW"/>
+      </Group>
+    </Groups>
+
+    <Buttons>
+      <Button guid="guidToolboxVSIXPackageCmdSet" id="ShowToolWindowCommandId" priority="0x0100" type="Button">
+        <Parent guid="guidToolboxVSIXPackageCmdSet" id="WorkflowToolsGroup" />
+        <Strings>
+          <ButtonText>Workflow Activities Toolbox</ButtonText>
+          <MenuText>Workflow Activities Toolbox</MenuText>
+          <ToolTipText>Открыть окно инструментов для активностей Workflow Foundation</ToolTipText>
+        </Strings>
+      </Button>
+    </Buttons>
+
+  </Commands>
+
+  <Symbols>
+    <GuidSymbol name="guidToolboxVSIXPackage" value="{dc5536e2-6a5f-42fc-a537-ccef27391f21}" />
+
+    <GuidSymbol name="guidToolboxVSIXPackageCmdSet" value="{c1d93f42-5d8e-44a2-9c70-8b23c276b5f1}">
+      <IDSymbol name="WorkflowToolsGroup" value="0x1020" />
+      <IDSymbol name="ShowToolWindowCommandId" value="0x0100" />
+    </GuidSymbol>
+  </Symbols>
+</CommandTable>
